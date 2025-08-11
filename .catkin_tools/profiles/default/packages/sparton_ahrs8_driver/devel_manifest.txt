@@ -1,0 +1,5 @@
+sparton_ahrs8_driver
+/Users/marcoreis/sparton_ahrs8_mod/devel/.private/sparton_ahrs8_driver/cmake.lock /Users/marcoreis/sparton_ahrs8_mod/devel/./cmake.lock
+/Users/marcoreis/sparton_ahrs8_mod/devel/.private/sparton_ahrs8_driver/lib/pkgconfig/sparton_ahrs8_driver.pc /Users/marcoreis/sparton_ahrs8_mod/devel/lib/pkgconfig/sparton_ahrs8_driver.pc
+/Users/marcoreis/sparton_ahrs8_mod/devel/.private/sparton_ahrs8_driver/share/sparton_ahrs8_driver/cmake/sparton_ahrs8_driverConfig-version.cmake /Users/marcoreis/sparton_ahrs8_mod/devel/share/sparton_ahrs8_driver/cmake/sparton_ahrs8_driverConfig-version.cmake
+/Users/marcoreis/sparton_ahrs8_mod/devel/.private/sparton_ahrs8_driver/share/sparton_ahrs8_driver/cmake/sparton_ahrs8_driverConfig.cmake /Users/marcoreis/sparton_ahrs8_mod/devel/share/sparton_ahrs8_driver/cmake/sparton_ahrs8_driverConfig.cmake

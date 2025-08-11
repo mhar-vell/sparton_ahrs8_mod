@@ -1,0 +1,1 @@
+/Users/marcoreis/sparton_ahrs8_mod/devel/.private/catkin_tools_prebuild/setup.sh
